@@ -570,4 +570,3 @@
 
 Dilihat dari perangkat pikir dari system berjalan dengan kebutuhan perangkat pikir, ada beberapa bagian user yang harus dilatih terutama dalam pengalaman komputernya. User dapat dibiasakan menggunakan application dan system dengan cara memberikan informasi dari setiap user interfacenya agar user tahu kegunaan tersebut untuk apa dan bagaimana cara menggunakannya atau bisa disebut juga user manual, jadi ada sebuah menu yang memberikan user manualnya agar ketika user tidak tahu atau lupa dapat melihatnya kembali. 
 
-[Dokumen Analisis Kebutuhan Perangkat Lunak.pdf](https://github.com/user-attachments/files/17907274/Dokumen.Analisis.Kebutuhan.Perangkat.Lunak.pdf)
