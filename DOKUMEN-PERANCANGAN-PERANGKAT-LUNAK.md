@@ -52,4 +52,3 @@
 
 ![image27](https://github.com/user-attachments/assets/a34697c2-d472-4be3-91fe-293bc529112d)
 
-[Dokumen Perancangan Perangkat Lunak.pdf](https://github.com/user-attachments/files/17907319/Dokumen.Perancangan.Perangkat.Lunak.pdf)
